@@ -16,7 +16,7 @@ Determinar la relación entre la adicción a las redes sociales y las habilidade
 
 - **Enfoque:** Cuantitativo  
 - **Tipo de investigación:** Básica  
-- **Nivel:** Correlacional  
+- **Nivel:** no Correlacional  
 - **Diseño:** No experimental  
 - **Población y muestra:** 41 estudiantes del primer ciclo de Enfermería  
 - **Muestreo:** Censo muestral  
